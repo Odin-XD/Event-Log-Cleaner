@@ -1,6 +1,6 @@
 # EventLogCleaner
 
-A Windows command-line tool that selectively removes events from the **System** event log (`System.evtx`) by Event ID. Built with native Win32 + `wevtapi` — no third-party dependencies.
+A Windows command-line tool that selectively removes events from the **System** event log (`System.evtx`) by Event ID. Built with native Win32 + `wevtapi`
 
 ## Disclaimer
 
